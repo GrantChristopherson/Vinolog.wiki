@@ -44,6 +44,9 @@
 > * When a user appreciates the wine tastes or tasting notes, they have the option to add the user as a 'friend in the field' via clickable link on the 'loved' cards.  These 'friends in the field' can be accessed via filter to have a more focused experience for the user.
 > * If a user changes their mind about the connection they have to a 'friend in the field', they can remove said friend from their list via a clickable link.
 
+## When leaving site...
+> * A logged in user has access to a logout button to leave the site and return to the splash page at anytime.
+
  
 
 
