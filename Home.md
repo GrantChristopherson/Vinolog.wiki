@@ -4,6 +4,7 @@
 ### 1. Post Wine & Tasting Notes
 > * CREATE (POST) a wine / tasting notes combination card for personal documentation.
 > * GET (READ) your wine / tasting note 'cards'.
+> * GET (READ) all users 'loved' wine / tasting note 'cards' to learn from other's experiences.
 > * UPDATE your cards if your opinion changes, or wine information not fully documented.
 > * DELETE a card you've created.
 
