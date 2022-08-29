@@ -19,7 +19,8 @@
 > * GET (READ) all friend's 'loved' wines and tasting notes
 > * DELETE a friend if your wine tastes no longer match up.
 
-
+---
+---
 ## User Stories
 
 
