@@ -35,8 +35,8 @@
 > * UPDATE a photo card you have previously posted.
 > * DELETE a photo card you have created
 
-### Search 
-> * CREATE (POST) a new search based off of specific words, one or more, that can be found in all users 'loved' cards.
+### Suggestions / Search
+> * CREATE (POST) a heavily filtered search based off of specific words from your 'loved' tasting notes if wine is somewhat similar (style, body, acidity, tannin) from all other users 'loved' cards.
 > * GET (READ) all results of a search in a tiled feed format.
 > * UPDATE search as a user types in search bar.
 > * DELETE your search by clicking a clear button.
