@@ -28,7 +28,9 @@
 ### Create a Comment
 > * A user that has logged in may leave a comment on other user's 'loved' wine cards to further discuss and connect to others that might have similar tastes.
 ### Update a Comment
-> * If a user changes their mind about their comment, they can update the comment or delete it if needed.
+> * If a user changes their mind about their comment, they can update the comment via clickable link on cards they have commented on.
+### Delete a Comment
+> * User comments can be deleted via clickable delete link accessed within the update link on cards they've commented on.
 
 ### Connecting to like minded wine lovers
 > * When a user appreciates the wine tastes or tasting notes, they have the option to add the user as a 'friend in the field' via clickable link on the 'loved' cards.  These 'friends in the field' can be accessed via filter to have a more focused experience for the user.
