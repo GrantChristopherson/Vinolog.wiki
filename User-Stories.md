@@ -43,5 +43,43 @@
 ### Delete a Friend in the Field
 > * If a user changes their mind about the connection they have to a 'friend in the field', they can remove said friend from their list via a clickable link.
 
+---
+## Cheers other users to show appreciation
+### Create a Cheers
+> * All user's 'loved' cards or comments within these cards, can be acknowledged by clicking a cheers icon.
+### View a card's Cheers
+> * 'Loved' cards and their comments will show the count of cheers next to their cheers icon.
+### Delete a Cheers
+> * Once a user has created a 'cheers', if they click the icon again, it will remove the cheers and update the count.
+
+---
 ## When leaving site...
 > * A logged in user has access to a logout button to leave the site and return to the splash page at anytime.
+
+---
+---
+# Future features to be added
+
+## Inspired Labels Feed
+### Create an Inspired Label card 
+> * Add your own photo or one found that you feel is great, with a concise information subtitle to create an Inspired label card.
+### View all Inspired Label cards
+> * Access a feed of all Inspired Label cards.
+### Update your Inspired Label cards
+> * Your cards have a clickable link to edit the information subtitle.
+### Delete your Inspired Label cards
+> * Access to deleting your card will be a clickable link available once clicking on the edit link.
+
+## Suggestions / Search
+### By default will show suggestions of similar wines that others have 'loved'.  
+> * This will be based off of heavily filtration of all user 'loved' wine cards.   Matching strictly to your 'loved' cards tasting notes... style / body / acidity / tannin if applicable as well as matching at least one tasting note characteristic from nose and one tasting note characteristic from palate.
+### Create a new Search
+> * Typing words into the input bar and will shift functionality to a search feature, filtering cards based strictly off input data.
+### View Suggestions or Search
+> * Feed without input information will show Suggestions
+> * If user starts to type in input bar, feed will be a filter based off of typed input correlating to all user tasting notes
+### Updating Search
+> * Feed will update on each key stroke within input field
+### Delete Search
+> * When the user has shifted the functionality to search by typing into input bar, clickable link will appear, that provides a clear functionality.  Clears input bar, and reverts this feed back to Suggestions.
+    
