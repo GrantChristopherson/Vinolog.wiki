@@ -3,8 +3,8 @@
 ---
 ## Splash Page log-in or Sign-up
 
-> * When a new, unregistered user lands on the splash page, they can either sign up or click on a demo button to experience the Vinolog site.
-> > * The demo button will have a few wine / tasting cards already created as well as  a few 'friends in the field' to simulate the site's real user experience.
+> * When a new, unregistered user lands on the splash page, they can either sign up or click on a demo button (accessed via login button) to experience the Vinolog site.
+> > * The demo button will have a few wine / tasting cards already created.
 > > *   If signing up, they will not have either cards or 'friends in the field' but will have simple helpful suggestions to lead them on down this path. 
 > * If the user has an account, they can log in from the splash page to access all of their pertinent user features.
 
@@ -13,7 +13,6 @@
 
 ### Create wine / tasting card
 > * Once logged in, a user can create a wine and affiliated tasting notes 'card' that they can refer to down the road.
-> > * Helpful hints can be accessed while filling out the form necessary to create a 'card', steering a user towards a more knowledgable experience of the wine. 
 > > * If the user selects 'loved' in the tasting notes form, that card will be visible to all other logged in users via feed option.
 ### Viewing wine / tasting cards
 > * All of your cards will be in a tiled feed format whether they are 'loved' or not.
